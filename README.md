@@ -62,3 +62,4 @@ Write an explicit schema from day one, including all the scalar fields you plan 
 Milvus is an open source project maintained by Zilliz and a broad contributor community. Windows behavior and client library versions can differ, so check the official documentation for the release you run.
 
 <!-- m:37bc9b20e9 -->
+
